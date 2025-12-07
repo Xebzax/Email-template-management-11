@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Email Templates — mngti apple ke (Admin)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#0B5FFF;
+      --muted:#6B7280;
+      --dark:#111827;
+      --border:#e5e7eb;
+      --bg:#ffffff;
+      --sidebar:#f8f9fc;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:var(--bg);
+      color:var(--dark);
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:18px 28px;
+      border-bottom:1px solid var(--border);
+      background:#fff;
+      position:sticky;
+      top:0;
+      z-index:30;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo-mark{
+      width:44px;height:44px;border-radius:8px;background:var(--dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;
+    }
+    .wordmark{display:flex;flex-direction:column;line-height:1}
+    .wordmark .name{font-family:Poppins;font-weight:600;font-size:18px;color:var(--dark)}
+    .wordmark .sub{font-size:12px;color:var(--muted);margin-top:2px}
+
+    nav.top-nav{display:flex;gap:18px;font-size:15px}
+    nav.top-nav a{color:var(--dark);text-decoration:none}
+
+    /* Layout */
+    .app {
+      display:flex;
+      min-height:calc(100vh - 72px);
+    }
+
+    /* Sidebar */
+    .sidebar{
+      width:250px;
+      background:var(--sidebar);
+      border-right:1px solid var(--border);
+      padding:22px;
+    }
+    .sidebar .brand{margin-bottom:20px}
+    .menu{display:flex;flex-direction:column;gap:10px}
+    .menu a{
+      display:block;padding:10px 12px;border-radius:8px;color:var(--dark);text-decoration:none;font-size:15px;
+    }
+    .menu a.active{background:#eef4ff;color:var(--primary);font-weight:600}
+    .menu a:hover{background:#fff}
+
+    /* Main content */
+    main{
+      flex:1;
+      padding:32px 40px;
+      background:var(--bg);
+    }
+    .container{max-width:1100px;margin:0 auto}
+    h1{font-family:Poppins;font-size:24px;margin:0 0 18px}
+    .card{
+      background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px;margin-bottom:20px;
+    }
+
+    .toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .left-controls{display:flex;gap:12px;align-items:center}
+    .btn{
+      display:inline-block;padding:10px 14px;border-radius:10px;background:var(--primary);color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:none;cursor:pointer;
+    }
+    .btn.secondary{background:#fff;color:var(--dark);border:1px solid var(--border)}
+
+    .search{padding:10px 12px;border:1px solid var(--border);border-radius:10px;width:320px;font-size:14px}
+
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:14px;border-bottom:1px solid #f3f4f6;text-align:left;font-size:15px}
+    th{background:#fafafb;font-weight:600;color:var(--muted)}
+    td.actions a{margin-right:8px;color:var(--primary);text-decoration:none;font-weight:600}
+
+    .muted{color:var(--muted);font-size:13px}
+    @media(max-width:900px){
+      .sidebar{display:none}
+      main{padding:20px}
+      .search{width:100%}
+      .toolbar{flex-direction:column;align-items:stretch;gap:12px}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand" aria-label="mngti apple ke">
+      <div class="logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16.5 7.5C16.5 9.15685 15.1569 10.5 13.5 10.5C13.5 8.84315 14.8431 7.5 16.5 7.5Z" fill="#ffffff"/>
+          <path d="M12 18C9.23858 18 7 15.7614 7 13C7 11.5 7.8 9.8 9.2 8.9C10.1 8.36 11.05 8.1 12 8.1C12.95 8.1 13.9 8.36 14.8 8.9C16.2 9.8 17 11.5 17 13C17 15.7614 14.7614 18 12 18Z" fill="#ffffff"/>
+        </svg>
+      </div>
+      <div class="wordmark">
+        <div class="name">mngti <span style="color:var(--primary)">apple</span> <span style="color:var(--muted)">ke</span></div>
+        <div class="sub">mngtiappleke.com</div>
+      </div>
+    </div>
+
+    <nav class="top-nav" aria-label="top navigation">
+      <a href="#">Dashboard</a>
+      <a href="#">Orders</a>
+      <a href="#">Products</a>
+      <a href="#">Customers</a>
+      <a href="#" aria-current="page">Templates</a>
+    </nav>
+  </header>
+
+  <div class="app">
+    <aside class="sidebar" aria-label="admin sidebar">
+      <div class="brand">
+        <div class="logo-mark" style="width:34px;height:34px"></div>
+        <div style="font-family:Poppins;font-weight:600">mngti <span style="color:var(--primary)">apple</span></div>
+      </div>
+
+      <nav class="menu" aria-label="admin menu">
+        <a href="#">Dashboard</a>
+        <a href="#">Orders</a>
+        <a href="#">Products</a>
+        <a href="#">Customers</a>
+        <a href="#">Messages</a>
+        <a href="#">Reviews</a>
+        <a class="active" href="#">Email Templates</a>
+        <a href="#">SMS Templates</a>
+        <a href="#">Settings</a>
+      </nav>
+    </aside>
+
+    <main>
+      <div class="container">
+        <h1>Email Template Management</h1>
+
+        <div class="card">
+          <div class="toolbar">
+            <div class="left-controls">
+              <button class="btn">+ New Template</button>
+              <input class="search" type="search" placeholder="Search templates by name or category" />
+            </div>
+            <div>
+              <select style="padding:10px 12px;border-radius:10px;border:1px solid var(--border);font-size:14px">
+                <option>All categories</option>
+                <option>Orders</option>
+                <option>Payments</option>
+                <option>Customers</option>
+                <option>System</option>
+              </select>
+            </div>
+          </div>
+
+          <table role="table" aria-label="templates table">
+            <thead>
+              <tr>
+                <th>Template</th>
+                <th>Category</th>
+                <th>Trigger</th>
+                <th>Last updated</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Order Confirmation</td>
+                <td>Orders</td>
+                <td>Auto</td>
+                <td class="muted">Jan 12, 2025</td>
+                <td class="actions"><a href="#">Edit</a> <a href="#">Preview</a></td>
+              </tr>
+              <tr>
+                <td>Payment Received (M-PESA)</td>
+                <td>Payments</td>
+                <td>Auto</td>
+                <td class="muted">Jan 10, 2025</td>
+                <td class="actions"><a href="#">Edit</a> <a href="#">Preview</a></td>
+              </tr>
+              <tr>
+                <td>Password Reset</td>
+                <td>System</td>
+                <td>Auto</td>
+                <td class="muted">Jan 02, 2025</td>
+                <td class="actions"><a href="#">Edit</a> <a href="#">Preview</a></td>
+              </tr>
+              <tr>
+                <td>Promo — January</td>
+                <td>Marketing</td>
+                <td>Manual</td>
+                <td class="muted">Dec 29, 2024</td>
+                <td class="actions"><a href="#">Edit</a> <a href="#">Activate</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" aria-labelledby="editor-title">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <h2 id="editor-title" style="margin:0;font-size:18px;font-family:Poppins">Edit Template — Order Confirmation</h2>
+            <div style="display:flex;gap:10px">
+              <button class="btn secondary">Preview</button>
+              <button class="btn">Save</button>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 320px;gap:20px">
+            <div>
+              <label style="display:block;font-weight:600;margin-bottom:8px">Subject</label>
+              <input type="text" style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--border);margin-bottom:12px" value="Your order {{order_id}} is received" />
+
+              <label style="display:block;font-weight:600;margin-bottom:8px">Body (HTML)</label>
+              <textarea style="width:100%;min-height:220px;padding:12px;border-radius:10px;border:1px solid var(--border);font-size:14px">
+Hello {{customer_name}},
+
+Thank you — we received your order #{{order_id}}. We will notify you when it ships.
+
+Regards,
+mngti apple ke
+              </textarea>
+            </div>
+
+            <aside style="background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px">
+              <div style="font-weight:600;margin-bottom:8px">Variables</div>
+              <div class="muted" style="font-size:14px;line-height:1.6">
+                <div>{{customer_name}}</div>
+                <div>{{order_id}}</div>
+                <div>{{total_amount}}</div>
+                <div>{{mpesa_code}}</div>
+                <div>{{store_name}}</div>
+              </div>
+
+              <div style="height:12px"></div>
+              <div style="font-weight:600;margin-bottom:8px">Actions</div>
+              <button class="btn" style="width:100%">Send Test Email</button>
+              <a class="btn secondary" style="display:inline-block;margin-top:10px;text-align:center;width:100%">Disable Template</a>
+            </aside>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
